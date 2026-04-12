@@ -1,0 +1,11 @@
+ADMIN 
+username: deden 
+password: masbey123
+
+PETUGAS
+username: petugas
+password: petugas123
+
+USER
+username: deden
+passwoes: 123
